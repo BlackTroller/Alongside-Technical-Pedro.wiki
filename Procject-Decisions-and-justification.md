@@ -2,7 +2,7 @@
 
 ## Stack Tecnológico / Technology Stack
 
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 16 (App Router)
 - **Linguagem / Language**: TypeScript
 - **UI**: shadcn/ui (Radix + Tailwind CSS)
 - **Base de dados / Database**: Supabase (PostgreSQL)
